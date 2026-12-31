@@ -1,0 +1,33 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: pure-mart-mongo
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: pure-mart-web
+    restart: unless-stopped
+    depends_on:
+      mongo:
+        condition: service_healthy
+    ports:
+      - "${PORT:-3000}:3000"
+    env_file:
+      - ../.env
+    environment:
+      NODE_ENV: production
+      MONGODB_URI: ${DOCKER_MONGODB_URI:-mongodb://mongo:27017/storify}
+      MONGODB_DB_NAME: ${MONGODB_DB_NAME:-storify}
+
+volumes:
+  mongo_data:

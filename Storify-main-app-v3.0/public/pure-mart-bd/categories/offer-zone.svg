@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <rect width="160" height="160" rx="28" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+  <circle cx="80" cy="70" r="40" fill="#e53935" opacity="0.14"/>
+  <text x="80" y="84" text-anchor="middle" font-size="44" font-family="system-ui,sans-serif">%</text>
+  <text x="80" y="138" text-anchor="middle" font-size="14" font-weight="700" font-family="system-ui,sans-serif" fill="#222831">Offer Zone</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <defs>
+    <linearGradient id="bgHoney" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F1E8"/>
+      <stop offset="100%" stop-color="#EAE2D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="20" fill="url(#bgHoney)"/>
+  <circle cx="960" cy="240" r="240" fill="#D97706" fill-opacity="0.10"/>
+  <circle cx="960" cy="240" r="165" fill="#F59E0B" fill-opacity="0.14"/>
+  <!-- Pure Mart BD Brand Pill -->
+  <rect x="72" y="58" width="186" height="38" rx="19" fill="#163D32"/>
+  <circle cx="94" cy="77" r="11" fill="#D8C8A8"/>
+  <path d="M94 70c3 3 4 7 0 12-4-5-3-9 0-12z" fill="#163D32"/>
+  <text x="174" y="83" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="14" letter-spacing="0.8" fill="#FFFFFF">PURE MART BD</text>
+  <!-- Headline -->
+  <text x="72" y="162" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="46" fill="#163D32">সুন্দরবনের খাঁটি প্রাকৃতিক মধু</text>
+  <text x="72" y="216" font-family="system-ui,-apple-system,sans-serif" font-weight="700" font-size="30" fill="#B45309">100% Raw • Unfiltered • Lab Tested</text>
+  <text x="72" y="266" font-family="system-ui,-apple-system,sans-serif" font-weight="500" font-size="21" fill="#5A5D53">কালোজিরা, লিচু ফুল ও খলিশা ফুলের অরিজিনাল মধু</text>
+  <!-- CTA Pill -->
+  <rect x="72" y="314" width="230" height="56" rx="12" fill="#163D32"/>
+  <text x="187" y="349" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="20" fill="#FFFFFF">অর্ডার করুন এখনি</text>
+  <!-- Honey Jar Vector -->
+  <g transform="translate(860,90)">
+    <rect x="42" y="20" width="116" height="30" rx="8" fill="#163D32"/>
+    <rect x="24" y="50" width="152" height="210" rx="34" fill="#F59E0B"/>
+    <rect x="38" y="64" width="124" height="182" rx="24" fill="#D97706" fill-opacity="0.35"/>
+    <rect x="34" y="112" width="132" height="92" rx="10" fill="#FFFFFF"/>
+    <text x="100" y="144" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="14" fill="#163D32">PURE MART BD</text>
+    <text x="100" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="15" fill="#B45309">Sundarban Honey</text>
+    <text x="100" y="190" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#5A5D53">100% Pure Raw</text>
+  </g>
+</svg>

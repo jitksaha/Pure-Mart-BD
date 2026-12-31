@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#fefce8"/>
+  <circle cx="300" cy="275" r="165" fill="#d97706" opacity="0.14"/>
+  <circle cx="300" cy="275" r="120" fill="#ffffff" stroke="#d97706" stroke-width="4" opacity="0.9"/>
+  <text x="300" y="305" text-anchor="middle" font-size="112" font-family="system-ui,sans-serif">🎁</text>
+  <rect x="180" y="455" width="240" height="44" rx="22" fill="#041f1e"/>
+  <text x="300" y="484" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="20" fill="#ffffff">Winter Pack</text>
+  <text x="300" y="545" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="22" fill="#222831">Ghee &amp; Gurr Combo</text>
+</svg>

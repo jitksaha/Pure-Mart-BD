@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="midBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#163D32"/>
+      <stop offset="100%" stop-color="#205545"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="18" fill="url(#midBg)"/>
+  <circle cx="1020" cy="200" r="190" fill="#D8C8A8" fill-opacity="0.14"/>
+  <rect x="64" y="54" width="196" height="36" rx="18" fill="#D8C8A8"/>
+  <text x="162" y="77" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="14" letter-spacing="1" fill="#163D32">PURE MART BD</text>
+  <text x="64" y="156" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="44" fill="#FFFFFF">100% Pure &amp; Lab-Tested Organic Foods</text>
+  <text x="64" y="210" font-family="system-ui,-apple-system,sans-serif" font-weight="500" font-size="22" fill="#E5E7EB">Honey • Cold-Pressed Oils • Ghee • Dates • Nuts • Spices</text>
+  <rect x="64" y="262" width="240" height="54" rx="12" fill="#E67E22"/>
+  <text x="184" y="296" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="20" fill="#FFFFFF">Explore All Brands</text>
+  <g transform="translate(880,100)">
+    <circle cx="100" cy="100" r="88" fill="#F5F1E8"/>
+    <text x="100" y="92" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#163D32">PURE MART</text>
+    <text x="100" y="122" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#E67E22">BD</text>
+    <text x="100" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="12" fill="#5A5D53">FLAGSHIP STORE</text>
+  </g>
+</svg>

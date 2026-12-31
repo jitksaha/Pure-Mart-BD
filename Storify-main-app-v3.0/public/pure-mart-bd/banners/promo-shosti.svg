@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f48721"/>
+      <stop offset="100%" stop-color="#d96b08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="20" fill="url(#g)"/>
+  <circle cx="960" cy="240" r="220" fill="#041f1e" opacity="0.14"/>
+  <circle cx="960" cy="240" r="150" fill="#041f1e" opacity="0.22"/>
+  <rect x="72" y="72" width="210" height="36" rx="18" fill="#041f1e"/>
+  <text x="177" y="95" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="15" fill="#ffffff">EXCLUSIVE COMBO DEALS</text>
+  <text x="72" y="175" font-family="system-ui,sans-serif" font-weight="800" font-size="52" fill="#ffffff">Shosti &amp; Pure Mart Combo</text>
+  <text x="72" y="232" font-family="system-ui,sans-serif" font-weight="500" font-size="24" fill="#f1f5f9">Save up to 14% on Ghee, Honey, Gurr &amp; Cooking Essentials</text>
+  <rect x="72" y="280" width="230" height="58" rx="12" fill="#ffffff"/>
+  <text x="187" y="317" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#041f1e">Explore Combos →</text>
+  <g transform="translate(860,140) scale(8)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/>
+  </g>
+</svg>

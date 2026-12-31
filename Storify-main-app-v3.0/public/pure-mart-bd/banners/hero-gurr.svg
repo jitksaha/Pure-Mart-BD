@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <defs>
+    <linearGradient id="bgGurr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102E25"/>
+      <stop offset="60%" stop-color="#163D32"/>
+      <stop offset="100%" stop-color="#1E5243"/>
+    </linearGradient>
+    <radialGradient id="glowGurr" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D8C8A8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D8C8A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="480" rx="20" fill="url(#bgGurr)"/>
+  <circle cx="940" cy="240" r="260" fill="url(#glowGurr)"/>
+  <circle cx="940" cy="240" r="190" fill="none" stroke="#D8C8A8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Pure Mart BD Brand Pill -->
+  <rect x="72" y="58" width="186" height="38" rx="19" fill="#D8C8A8"/>
+  <circle cx="94" cy="77" r="11" fill="#163D32"/>
+  <path d="M94 70c3 3 4 7 0 12-4-5-3-9 0-12z" fill="#A5B89A"/>
+  <text x="174" y="83" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="14" letter-spacing="0.8" fill="#163D32">PURE MART BD</text>
+  <!-- Headline -->
+  <text x="72" y="162" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="46" fill="#FFFFFF">ঝোলা, দানাদার ও পাটালি</text>
+  <text x="72" y="218" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="46" fill="#D8C8A8">সিজনের সেরা খাঁটি গুড়</text>
+  <text x="72" y="268" font-family="system-ui,-apple-system,sans-serif" font-weight="500" font-size="22" fill="#E5E7EB">১০০% কেমিক্যাল-মুক্ত • সরাসরি প্রিমিয়াম কালেকশন</text>
+  <!-- CTA Pill -->
+  <rect x="72" y="314" width="246" height="56" rx="12" fill="#E67E22"/>
+  <text x="195" y="349" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="21" fill="#FFFFFF">প্রি-অর্ডার করুন এখনি</text>
+  <!-- Decorative Packaging & Jaggery Art -->
+  <g transform="translate(790,95)">
+    <rect x="30" y="65" width="240" height="190" rx="18" fill="#F5F1E8"/>
+    <rect x="30" y="65" width="240" height="54" rx="18" fill="#1E5243"/>
+    <rect x="30" y="102" width="240" height="17" fill="#1E5243"/>
+    <text x="150" y="99" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="18" fill="#D8C8A8">PURE MART BD</text>
+    <text x="150" y="158" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#163D32">Organic Patali Gurr</text>
+    <text x="150" y="188" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#5A5D53">100% Pure &amp; Lab Tested</text>
+    <rect x="85" y="208" width="130" height="28" rx="14" fill="#163D32"/>
+    <text x="150" y="227" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="13" fill="#FFFFFF">NET WT 2 KG</text>
+    <!-- Golden Jaggery Discs -->
+    <ellipse cx="260" cy="245" rx="54" ry="20" fill="#B45309"/>
+    <ellipse cx="260" cy="233" rx="54" ry="20" fill="#D97706"/>
+    <ellipse cx="260" cy="222" rx="46" ry="15" fill="#F59E0B" opacity="0.55"/>
+  </g>
+</svg>

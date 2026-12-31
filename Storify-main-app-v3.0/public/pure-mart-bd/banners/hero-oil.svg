@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <defs>
+    <linearGradient id="bgOil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#163D32"/>
+      <stop offset="100%" stop-color="#0E2820"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="20" fill="url(#bgOil)"/>
+  <circle cx="950" cy="240" r="220" fill="#A5B89A" fill-opacity="0.14"/>
+  <!-- Pure Mart BD Brand Pill -->
+  <rect x="72" y="58" width="186" height="38" rx="19" fill="#D8C8A8"/>
+  <circle cx="94" cy="77" r="11" fill="#163D32"/>
+  <path d="M94 70c3 3 4 7 0 12-4-5-3-9 0-12z" fill="#A5B89A"/>
+  <text x="174" y="83" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="14" letter-spacing="0.8" fill="#163D32">PURE MART BD</text>
+  <!-- Headline -->
+  <text x="72" y="162" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="44" fill="#FFFFFF">ঘানি ভাঙা দেশি সরিষার তেল</text>
+  <text x="72" y="216" font-family="system-ui,-apple-system,sans-serif" font-weight="700" font-size="34" fill="#D8C8A8">ও খাঁটি গাওয়া ঘি</text>
+  <text x="72" y="268" font-family="system-ui,-apple-system,sans-serif" font-weight="500" font-size="21" fill="#E5E7EB">Cold-Pressed • Zero Adulteration • Pure Mart BD</text>
+  <!-- CTA Pill -->
+  <rect x="72" y="314" width="230" height="56" rx="12" fill="#D8C8A8"/>
+  <text x="187" y="349" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="20" fill="#163D32">সবগুলো দেখুন</text>
+  <!-- Oil Bottle & Ghee Jar Vector -->
+  <g transform="translate(835,85)">
+    <rect x="52" y="16" width="38" height="36" rx="6" fill="#D8C8A8"/>
+    <path d="M36 74c0-14 14-22 35-22s35 8 35 22v170c0 14-12 24-26 24H62c-14 0-26-10-26-24V74z" fill="#EAB308"/>
+    <rect x="44" y="120" width="54" height="84" rx="8" fill="#FFFFFF"/>
+    <text x="71" y="152" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="11" fill="#163D32">PURE</text>
+    <text x="71" y="167" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="11" fill="#163D32">MART BD</text>
+    <text x="71" y="188" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="10" fill="#B45309">Mustard Oil</text>
+    <!-- Ghee Jar -->
+    <rect x="148" y="134" width="84" height="20" rx="6" fill="#D8C8A8"/>
+    <rect x="136" y="154" width="108" height="114" rx="20" fill="#F59E0B"/>
+    <rect x="146" y="180" width="88" height="58" rx="8" fill="#FFFFFF"/>
+    <text x="190" y="205" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="12" fill="#163D32">PURE MART</text>
+    <text x="190" y="224" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="12" fill="#B45309">Gawa Ghee</text>
+  </g>
+</svg>

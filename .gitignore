@@ -1,0 +1,63 @@
+# Dependencies & Package Managers
+**/node_modules/
+**/.pnp
+**/.pnp.*
+**/.pnpm-store/
+**/.yarn/*
+
+# Next.js & Web Builds
+**/.next/
+**/.next-*/
+**/out/
+**/build/
+**/dist/
+**/.vercel/
+
+# Mobile App Builds & Native Binaries (GitHub 100MB limit)
+*.apk
+*.aab
+*.ipa
+**/.expo/
+**/android/.gradle/
+**/android/app/build/
+**/android/build/
+**/ios/Pods/
+**/ios/build/
+
+# Database Dumps & Backups
+*.archive
+*.archive.gz
+*.dump
+*.sql
+*.gz
+
+# Environment & Secrets (NEVER commit secrets)
+.env
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime Uploads & Private Storage
+**/public/uploads/
+**/public/images/vendors/
+**/private-uploads/
+
+# Logs, Cache & Tooling
+.DS_Store
+**/.DS_Store
+*.log
+*.swp
+*.pem
+*.tsbuildinfo
+**/next-env.d.ts
+**/coverage/
+.deploy-pause
+**/.deploy-pause
+**/.codex/
+**/.agents/
+**/.trae/
+**/.superpowers/
+**/docs/superpowers/
+**/docs/security-audit-*/
+**/docs/audit/
+**/CLAUDE.md
